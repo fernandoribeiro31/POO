@@ -2,6 +2,8 @@
 
 > **Projeto Final da Disciplina de Programação Orientada a Objetos (POO)**
 
+Alunos: FERNANDO ÁVILA & DARLAN DOUGLAS
+
 Este é um sistema desenvolvido em Java para gerenciamento de reservas de um hotel. O projeto aplica os pilares da Orientação a Objetos (Encapsulamento, Herança, Polimorfismo e Abstração) em uma aplicação de console robusta e modular.
 
 ## 🚀 Funcionalidades
